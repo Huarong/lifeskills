@@ -1,0 +1,7 @@
+interface:
+  display_name: "长篇小说工作流"
+  short_description: "小说仓库内的分卷规划、续写和状态同步技能"
+  default_prompt: "Use $long-novel-writer to在当前小说仓库中规划分卷、整理卷纲、续写章节并同步角色志与世界观。"
+
+policy:
+  allow_implicit_invocation: true
